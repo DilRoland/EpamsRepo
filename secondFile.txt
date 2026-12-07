@@ -1,8 +1,8 @@
 Second line 1
-Second line 2
+git_2 version of line 2
 Second line 3
 Second line 4
-Second line 5
+git_2 version of line 5
 Second line 6
 Second line 7
 Second line 8
