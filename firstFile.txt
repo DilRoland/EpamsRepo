@@ -1,6 +1,6 @@
-Line 1
+Folder 2: changed line 1
 Step 7: changed line 2
-Line 3
+Folder 2: changed line 3
 Step 7: changed line 4
 Line 5
 Line 6
